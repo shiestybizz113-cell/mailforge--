@@ -1,0 +1,12 @@
+# Byte-compiled / runtime files
+__pycache__/
+*.py[cod]
+
+# Environments
+.env
+
+# Editor directories
+.vscode/
+
+# macOS
+.DS_Store
